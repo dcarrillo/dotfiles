@@ -8,10 +8,10 @@
     ): Spawn("flameshot gui"),
     (
         modifiers: [
-            Super,
+            Alt,
         ],
-        key: "Up",
-    ): Maximize,
+        key: "F4",
+    ): Close,
     (
         modifiers: [
             Super,
@@ -28,26 +28,26 @@
         modifiers: [
             Super,
         ],
-        key: "q",
-    ): Disable,
-    (
-        modifiers: [
-            Super,
-        ],
-        key: "g",
-    ): Spawn("xdg-open https://app.grammarly.com/ddocs/2858393323"),
-    (
-        modifiers: [
-            Alt,
-        ],
-        key: "F4",
-    ): Close,
+        key: "Up",
+    ): Maximize,
     (
         modifiers: [
             Super,
         ],
         key: "t",
     ): Spawn("xdg-open https://www.deepl.com/en/write"),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Down",
+    ): Minimize,
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "q",
+    ): Disable,
     (
         modifiers: [
             Ctrl,
@@ -60,6 +60,6 @@
         modifiers: [
             Super,
         ],
-        key: "Down",
-    ): Minimize,
+        key: "g",
+    ): Spawn("xdg-open https://app.grammarly.com/ddocs/2858393323"),
 }
