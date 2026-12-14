@@ -38,7 +38,8 @@ zstyle ':prezto:load' pmodule \
   'ssh' \
   'aws' \
   'fzf-tab' \
-  'zsh-z'
+  'zsh-z' \
+  'question'
 
 #
 # Editor
@@ -59,6 +60,13 @@ zstyle ':prezto:module:editor' key-bindings 'emacs'
 #
 
 zstyle ':prezto:module:prompt' theme 'powerlevel10k'
+
+#
+# Question
+#
+
+zstyle ':prezto:module:question' command \
+  opencode run --archived --agent plan --log-level none --model 'deepseek/deepseek-flash' --
 
 #
 # Python
