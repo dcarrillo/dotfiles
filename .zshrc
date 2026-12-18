@@ -72,6 +72,7 @@ alias tfp='terraform plan'
 alias vim=nvim
 alias yayU='yay -Suy --noconfirm'
 alias inlyne='inlyne --scale 2 --theme dark'
+alias tbp='terminal-browser open'
 
 ##### Functions to be used from command line #####
 
