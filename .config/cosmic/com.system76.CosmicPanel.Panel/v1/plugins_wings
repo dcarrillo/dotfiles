@@ -2,7 +2,7 @@ Some(([
     "com.system76.CosmicAppletTiling",
     "com.system76.CosmicAppList",
 ], [
-    "es.dcarrillo.StocksApplet",
+    "com.github.dcarrillo.stocks-applet",
     "com.nick42d.CosmicAppletArch",
     "io.github.cosmic_utils.minimon-applet",
     "com.github.dani.TailscaleStatus",
