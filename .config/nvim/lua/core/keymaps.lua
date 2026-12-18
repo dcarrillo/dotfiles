@@ -304,11 +304,13 @@ keymap(
 	vim.tbl_extend("force", opts, { desc = "Toggle markdown rendering" })
 )
 
+keymap("n", "<leader>bv", "<cmd>BrowseViewer<cr>", vim.tbl_extend("force", opts, { desc = "Preview in browser" }))
+
 -- Leap
 keymap({ "n", "x", "o" }, "s", "<Plug>(leap)")
 keymap("n", "S", "<Plug>(leap-from-window)")
 
--- Recommended/example keymaps
+-- Opencode
 keymap({ "n", "x" }, "<leader>aa", function()
 	require("opencode").ask("@this: ")
 end, { desc = "Ask opencode…" })
