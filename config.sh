@@ -24,8 +24,10 @@ main()
             shift
             copy_dotfiles "$@"
         ;;
-        **)
-            echo "Usage: $0 <--install>"
+        *)
+            echo "Usage: $0 <--install>" >&2
+            popd > /dev/null
+            return 1
         ;;
     esac
 
